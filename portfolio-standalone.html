@@ -1,0 +1,1035 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fernando Mizukami · Portfólio · Trainee Next AI</title>
+<meta name="description" content="Portfólio de Fernando Mizukami — desenvolvedor de software independente e fundador da Lara Nexus. Candidatura ao programa Trainee Next AI do Grupo OLX.">
+<meta property="og:title" content="Fernando Mizukami · Portfólio Next AI">
+<meta property="og:description" content="Produtos de software com IA: Lara Nexus, Lara Juris, FeP e Faruk Ops.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1220'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' fill='white' text-anchor='middle'%3EFM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f9;--surface:#fff;--ink:#0f172a;--ink-2:#334155;--muted:#64748b;--line:#e2e8f0;
+  --blue:#2563eb;--blue-2:#1d4ed8;--blue-soft:#eff6ff;--navy:#0b1220;--ok:#059669;--warn:#d97706;
+  --radius:18px;--shadow:0 1px 2px rgba(15,23,42,.06),0 12px 32px -12px rgba(15,23,42,.18);
+  --font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(246,247,249,.82);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.nav.scrolled{border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.brand .mono{width:34px;height:34px;border-radius:10px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:700}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{color:var(--ink-2);font-size:14px;font-weight:500}
+.nav ul a:hover{color:var(--blue);text-decoration:none}
+.menu-btn{display:none;background:none;border:0;cursor:pointer;color:var(--ink)}
+/* hero */
+.hero{padding:88px 0 72px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-40% -10% auto auto;width:720px;height:720px;background:radial-gradient(closest-side,rgba(37,99,235,.14),transparent);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--blue-2);background:var(--blue-soft);border:1px solid #dbeafe;padding:6px 12px;border-radius:999px}
+.eyebrow .dot{width:7px;height:7px;border-radius:50%;background:var(--blue)}
+h1{font-size:clamp(38px,5.4vw,64px);line-height:1.04;letter-spacing:-.035em;margin:20px 0 18px}
+h1 .grad{background:linear-gradient(90deg,var(--blue),#0ea5e9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--ink-2);max-width:600px;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;font-weight:600;font-size:15px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{text-decoration:none;transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:var(--blue-2)}
+.btn svg.i{width:18px;height:18px}
+.hero-card{background:var(--navy);color:#cbd5e1;border-radius:22px;padding:22px;box-shadow:0 30px 60px -20px rgba(11,18,32,.5);font-family:var(--mono);font-size:13.5px}
+.hero-card .bar{display:flex;gap:6px;margin-bottom:16px}.hero-card .bar i{width:10px;height:10px;border-radius:50%;background:#334155}
+.hero-card .k{color:#7dd3fc}.hero-card .s{color:#a7f3d0}.hero-card .c{color:#64748b}
+.hero-card pre{margin:0;white-space:pre-wrap}
+.facts{display:flex;flex-wrap:wrap;gap:22px;margin-top:36px;color:var(--muted);font-size:14px}
+.facts span{display:inline-flex;align-items:center;gap:8px}
+.facts svg.i{width:18px;height:18px;color:var(--blue)}
+/* sections */
+section{padding:84px 0}
+.sec-head{max-width:720px;margin-bottom:40px}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+h2{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.025em;line-height:1.15;margin:10px 0 12px}
+.sec-head p{color:var(--ink-2);font-size:17px;margin:0}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* about */
+.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:40px}
+.about-grid p{color:var(--ink-2);font-size:16.5px;margin:0 0 14px}
+.timeline{display:grid;gap:14px}
+.tl{display:flex;gap:14px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.tl .ico{width:42px;height:42px;border-radius:12px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;flex:none}
+.tl b{display:block;font-size:15px}.tl span{color:var(--muted);font-size:14px}
+/* projects */
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.proj:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cbd5e1}
+.proj-top{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.logo{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;flex:none}
+.logo svg{width:30px;height:30px}
+.proj h3{margin:0;font-size:21px;letter-spacing:-.015em}
+.status{font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;display:inline-block;margin-top:3px}
+.st-live{background:#ecfdf5;color:#047857}.st-proto{background:#eff6ff;color:#1d4ed8}.st-demo{background:#fff7ed;color:#c2410c}.st-doc{background:#f1f5f9;color:#475569}
+.proj p{color:var(--ink-2);margin:0 0 14px;font-size:15.5px}
+.proj ul.feat{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px}
+.proj ul.feat li{display:flex;gap:10px;font-size:14.5px;color:var(--ink-2)}
+.proj ul.feat svg.i{width:18px;height:18px;color:var(--ok);margin-top:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.chip{font-size:12.5px;font-family:var(--mono);background:var(--bg);border:1px solid var(--line);color:var(--ink-2);padding:3px 9px;border-radius:8px}
+.value{margin-top:auto;padding:14px 16px;border-radius:12px;background:var(--blue-soft);border:1px solid #dbeafe;font-size:14px;color:#1e3a8a}
+.value b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue-2);margin-bottom:4px}
+.proj-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.btn.sm{padding:9px 14px;font-size:14px;border-radius:10px}
+/* showcase (html dentro de html) */
+.showcase{background:var(--navy);color:#e2e8f0;border-radius:26px;padding:26px;box-shadow:0 40px 80px -30px rgba(11,18,32,.55)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{display:inline-flex;align-items:center;gap:8px;background:transparent;color:#94a3b8;border:1px solid #1e293b;padding:10px 14px;border-radius:12px;font:600 14px var(--font);cursor:pointer;transition:all .15s}
+.tab:hover{color:#e2e8f0;border-color:#334155}
+.tab[aria-selected=true]{background:#fff;color:var(--ink);border-color:#fff}
+.tab svg.i{width:18px;height:18px}
+.browser{background:#111827;border:1px solid #1f2937;border-radius:16px;overflow:hidden}
+.browser .chrome{display:flex;align-items:center;gap:12px;padding:10px 14px;border-bottom:1px solid #1f2937;background:#0f172a}
+.browser .dots{display:flex;gap:6px}.browser .dots i{width:10px;height:10px;border-radius:50%;background:#334155}
+.browser .url{flex:1;background:#1e293b;color:#94a3b8;font:12.5px var(--mono);padding:6px 12px;border-radius:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.browser a.open{color:#93c5fd;font-size:13px;white-space:nowrap}
+.browser iframe{display:block;width:100%;height:620px;border:0;background:#fff}
+.show-note{display:flex;gap:10px;align-items:flex-start;color:#94a3b8;font-size:13.5px;margin-top:14px}
+.show-note svg.i{width:18px;height:18px;color:#7dd3fc;margin-top:1px}
+/* arch */
+.arch{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:8px}
+.node{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;position:relative}
+.node .ico{width:44px;height:44px;margin:0 auto 10px;border-radius:12px;display:grid;place-items:center;background:var(--blue-soft);color:var(--blue)}
+.node b{display:block;font-size:14.5px}.node span{font-size:12.5px;color:var(--muted)}
+.node:not(:last-child):after{content:"";position:absolute;right:-12px;top:50%;width:12px;height:2px;background:#cbd5e1}
+.arch-title{font-weight:700;margin:34px 0 12px;display:flex;align-items:center;gap:10px}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.skill h4{margin:12px 0 10px;font-size:17px}
+.skill .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--navy);color:#fff}
+/* contact */
+.contact{background:linear-gradient(135deg,var(--navy),#13213f);color:#e2e8f0;border-radius:26px;padding:48px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.contact h2{color:#fff}.contact p{color:#94a3b8}
+.handles{display:grid;gap:12px}
+.handle{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:14px 16px;border-radius:14px;color:#fff;transition:background .15s}
+.handle:hover{background:rgba(255,255,255,.1);text-decoration:none}
+.handle small{display:block;color:#94a3b8;font-size:12.5px}
+.handle svg{width:22px;height:22px}
+footer{padding:36px 0 48px;color:var(--muted);font-size:13.5px;text-align:center}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(11,18,32,.6);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.modal.open{display:flex}
+.modal-box{background:var(--surface);border-radius:20px;max-width:1100px;width:100%;overflow:hidden;box-shadow:0 40px 100px -20px rgba(0,0,0,.5)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line)}
+.modal-head b{font-size:15px}
+.modal-head button{background:var(--bg);border:1px solid var(--line);border-radius:10px;width:36px;height:36px;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.modal iframe{width:100%;height:min(78vh,700px);border:0;display:block}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media (max-width:960px){
+  .hero-grid,.about-grid,.contact{grid-template-columns:1fr}
+  .proj-grid{grid-template-columns:1fr}.skills{grid-template-columns:1fr 1fr}
+  .arch{grid-template-columns:1fr 1fr}.node:after{display:none}
+  .browser iframe{height:560px}
+}
+@media (max-width:720px){
+  .nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--surface);border-bottom:1px solid var(--line)}
+  .nav ul.open{display:flex}.nav ul a{display:block;padding:14px 24px}
+  .menu-btn{display:block}.skills{grid-template-columns:1fr}.contact{padding:28px}
+  section{padding:64px 0}.hero{padding:56px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* =====================================================================
+   v2 · Navegação sem rolagem (modo app), scroll-spy, a11y e polimento
+   ===================================================================== */
+:root{--nav-h:64px;--ease:cubic-bezier(.2,.7,.2,1)}
+.sr-only{position:fixed!important;top:0;left:0;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;background:var(--ink);color:#fff;padding:10px 14px;border-radius:10px;font-weight:600;transition:top .2s}
+.skip:focus{top:12px;text-decoration:none}
+:focus-visible{outline:3px solid #93c5fd;outline-offset:2px;border-radius:8px}
+[tabindex="-1"]:focus{outline:none}
+section{scroll-margin-top:calc(var(--nav-h) + 8px)}
+/* nav */
+.nav{position:fixed;left:0;right:0;top:0}
+body{padding-top:var(--nav-h)}
+.nav ul a{position:relative;padding:6px 2px;transition:color .15s}
+.nav ul a:after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;border-radius:2px;background:var(--blue);transform:scaleX(0);transition:transform .25s var(--ease)}
+.nav ul a[aria-current="true"]{color:var(--blue)}
+.nav ul a[aria-current="true"]:after,.nav ul a:hover:after{transform:scaleX(1)}
+.nav ul{gap:22px}
+.nav-tools{display:flex;align-items:center;gap:8px}
+.mode-btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);border-radius:10px;padding:7px 11px;font:600 13px var(--font);cursor:pointer;transition:border-color .15s,color .15s}
+.mode-btn:hover{border-color:#cbd5e1;color:var(--ink)}
+.mode-btn svg.i{width:17px;height:17px}
+.mode-btn .ico-scroll{display:none}
+body:not(.app) .mode-btn .ico-scroll{display:block}body:not(.app) .mode-btn .ico-app{display:none}
+.nav-progress{position:absolute;left:0;right:0;bottom:-1px;height:2px}
+.nav-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--blue),#0ea5e9);transition:width .35s var(--ease)}
+/* ---------- MODO APP: uma seção por tela, sem rolar a página ---------- */
+body.app{height:100dvh;overflow:hidden}
+body.app main{height:calc(100dvh - var(--nav-h));position:relative}
+body.app .panel{display:none;height:100%;overflow-y:auto;overscroll-behavior:contain;padding:clamp(20px,4vh,44px) 0 96px;border:0;scrollbar-width:thin}
+body.app .panel.active{display:flex;flex-direction:column;justify-content:center;animation:panelIn .38s var(--ease)}
+body.app .panel.active>.wrap{width:100%}
+body.app .panel.active.tall{justify-content:flex-start}
+body.app.dir-back .panel.active{animation-name:panelBack}
+@keyframes panelIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}
+@keyframes panelBack{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+body.app footer{display:none}
+body.app .reveal{opacity:1;transform:none}
+body.app .hero{padding-top:clamp(20px,4vh,44px)}
+body.app .sec-head{margin-bottom:24px}
+body.app .hero:before{display:none}
+body.app .hero{background:radial-gradient(600px 600px at 85% 10%,rgba(37,99,235,.12),transparent 70%)}
+/* pager flutuante */
+.pager{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:6px;background:rgba(15,23,42,.92);color:#e2e8f0;border-radius:999px;padding:6px;box-shadow:0 14px 40px -12px rgba(11,18,32,.55);backdrop-filter:blur(8px)}
+.pager button{width:36px;height:36px;border-radius:50%;border:0;background:transparent;color:#e2e8f0;display:grid;place-items:center;cursor:pointer;transition:background .15s}
+.pager button:hover:not(:disabled){background:rgba(255,255,255,.12)}
+.pager button:disabled{opacity:.3;cursor:default}
+.pg-mid{display:flex;flex-direction:column;align-items:center;min-width:110px;padding:0 4px}
+#pg-title{font-size:13px;font-weight:600;line-height:1.3}
+.pg-dots{display:flex;gap:5px;margin-top:4px}
+.pg-dots button{width:7px;height:7px;padding:0;border-radius:99px;background:#475569;transition:width .25s var(--ease),background .25s}
+.pg-dots button[aria-current="true"]{width:18px;background:#60a5fa}
+.pg-dots button:hover{background:#94a3b8}
+/* ---------- Projetos: master-detail ---------- */
+.proj-layout{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:36px;align-items:start}
+.proj-side .sec-head{margin-bottom:20px}
+.proj-side h2{font-size:clamp(24px,2.6vw,32px)}
+.proj-side .sec-head p{font-size:15px}
+.proj-list{display:grid;gap:8px}
+.pl-item{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font:inherit;color:var(--ink);transition:border-color .15s,box-shadow .15s,transform .15s}
+.pl-item:hover{border-color:#cbd5e1;transform:translateX(2px)}
+.pl-item[aria-selected="true"]{border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.14)}
+.pl-item b{display:block;font-size:15px}.pl-item small{color:var(--muted);font-size:12.5px}
+.pl-logo{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:#fff;flex:none}
+.pl-logo svg.i{width:20px;height:20px}
+.pl-logo.big{width:56px;height:56px;border-radius:16px}.pl-logo.big svg.i{width:28px;height:28px}
+.pl-sep{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:8px 2px 0}
+.pl-hint{font-size:12.5px;color:var(--muted);margin:10px 2px 0}
+.proj-stage{position:relative;min-width:0}
+.proj-stage .proj{display:none}
+.proj-stage .proj.on{display:flex;animation:cardIn .35s var(--ease)}
+.no-js .proj-stage .proj{display:flex;margin-bottom:20px}
+@keyframes cardIn{from{opacity:0;transform:translateY(8px) scale(.995)}to{opacity:1;transform:none}}
+.proj-stage .proj:hover{transform:none}
+/* ---------- Demos: abas verticais + navegador ---------- */
+.demo-layout{display:grid;grid-template-columns:minmax(240px,300px) 1fr;gap:28px;align-items:start}
+.demo-side .sec-head{margin-bottom:18px}
+.demo-side h2{font-size:clamp(24px,2.6vw,32px)}
+.demo-side .sec-head p{font-size:15px}
+.demo-side .tabs{flex-direction:column;gap:8px;margin:0}
+.demo-side .tab{justify-content:flex-start;text-align:left;width:100%;background:var(--surface);color:var(--ink-2);border:1px solid var(--line);padding:10px 12px}
+.demo-side .tab span{display:flex;flex-direction:column;line-height:1.25}
+.demo-side .tab small{font-weight:500;color:var(--muted);font-size:12px}
+.demo-side .tab:hover{color:var(--ink);border-color:#cbd5e1}
+.demo-side .tab[aria-selected=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.demo-side .tab[aria-selected=true] small{color:#94a3b8}
+.demo-side .show-note{color:var(--muted);margin-top:14px}
+.demo-side .show-note svg.i{color:var(--blue)}
+.showcase{padding:14px}
+.frame-wrap{position:relative;background:#fff}
+.browser iframe{height:clamp(420px,calc(100dvh - var(--nav-h) - 190px),720px)}
+.frame-gate{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#1e1b4b,#0b1220);color:#e2e8f0;padding:20px}
+.frame-gate[hidden]{display:none}
+.gate-card{max-width:440px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px}
+.gate-card b{font-size:18px}.gate-card p{color:#94a3b8;margin:0;font-size:14px}
+.gate-card .btn{width:100%;justify-content:center}
+.gate-card .btn:not(.primary){background:transparent;color:#e2e8f0;border-color:#334155}
+.frame-loading{position:absolute;left:0;right:0;top:0;height:3px;overflow:hidden;opacity:0;transition:opacity .2s}
+.frame-loading.on{opacity:1}
+.frame-loading span{position:absolute;inset:0;width:40%;background:linear-gradient(90deg,transparent,#60a5fa,transparent);animation:load 1s linear infinite}
+@keyframes load{from{transform:translateX(-100%)}to{transform:translateX(260%)}}
+.browser a.open{padding:4px 8px;border-radius:8px}.browser a.open:hover{background:#1e293b;text-decoration:none}
+/* microinterações */
+.btn:active{transform:translateY(0) scale(.98)}
+.node{transition:transform .2s var(--ease),box-shadow .2s,border-color .2s}
+.node:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#bfdbfe}
+.skill{transition:transform .2s var(--ease),box-shadow .2s}.skill:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.handle{transition:background .15s,transform .15s}.handle:hover{transform:translateX(3px)}
+/* responsivo */
+@media (max-width:1100px){.nav ul{gap:14px}.nav ul a{font-size:13.5px}.brand-txt{display:none}}
+@media (max-width:960px){
+  .proj-layout,.demo-layout{grid-template-columns:1fr;gap:18px}
+  .proj-list,.demo-side .tabs{display:flex;flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:6px;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .proj-list::-webkit-scrollbar,.demo-side .tabs::-webkit-scrollbar{display:none}
+  .pl-item,.demo-side .tab{flex:none;width:auto;scroll-snap-align:start}
+  .pl-sep,.pl-hint{display:none}
+  .proj-side .sec-head p,.demo-side .sec-head p{display:none}
+  .demo-side .show-note{display:none}
+  .browser iframe{height:clamp(420px,calc(100dvh - var(--nav-h) - 250px),640px)}
+}
+@media (max-width:900px){
+  .nav ul{display:none;position:absolute;top:var(--nav-h);left:0;right:0;flex-direction:column;gap:0;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:0 20px 40px -20px rgba(15,23,42,.25)}
+  .nav ul.open{display:flex;animation:cardIn .2s var(--ease)}
+  .nav ul a{display:block;padding:14px 24px;font-size:15px}
+  .nav ul a:after{left:24px;right:auto;width:24px;bottom:8px}
+  .menu-btn{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--surface)}
+  .brand-txt{display:inline}
+}
+@media (max-width:520px){
+  .mode-btn span{display:none}.brand-txt{display:none}
+  .pager{bottom:12px}.pg-mid{min-width:92px}
+  body.app .panel{padding-bottom:88px}
+  .pl-item small,.demo-side .tab small{display:none}
+}
+@media (prefers-reduced-motion:reduce){body.app .panel.active,.proj-stage .proj.on,.frame-loading span{animation:none!important}}
+/* v2.1 · ajustes para caber numa tela sem rolagem (notebooks 768px de altura) */
+html.app-lock{overflow:hidden;height:100%}
+body.app .hero h1{font-size:clamp(32px,min(5vw,7.4vh),60px);margin:16px 0 14px}
+body.app .hero .lead{font-size:clamp(16px,2.3vh,19px);margin-bottom:22px}
+body.app .hero .facts{margin-top:22px}
+body.app .panel{padding-bottom:84px}
+@media (max-height:860px){
+  body.app .proj-side .sec-head p,body.app .demo-side .sec-head p{display:none}
+  body.app .pl-item{padding:8px 10px}
+  body.app .pl-logo{width:34px;height:34px}
+  body.app .demo-side .tab{padding:8px 10px}
+  body.app .sec-head h2{font-size:clamp(24px,4.2vh,36px)}
+  body.app .about-grid p{font-size:15.5px;margin-bottom:10px}
+  body.app .tl{padding:11px 14px}
+  body.app .arch-title{margin:18px 0 10px}
+  body.app .node{padding:12px}
+  body.app .skill{padding:16px}
+}
+@media (max-height:700px){body.app .demo-side .show-note{display:none}}
+@media (min-width:961px){.pager{left:auto;right:24px;transform:none}}
+body.app .hero .facts{gap:8px 20px}
+.proj-layout>*,.demo-layout>*{min-width:0}
+html,body{overflow-x:clip}
+@media (max-width:520px){
+  .mode-btn{padding:9px}
+  .mode-btn span{display:inline!important;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  body.app .sec-head h2,body.app .proj-side h2,body.app .demo-side h2{font-size:26px}
+  body.app .hero h1{font-size:34px}
+}
+
+</style>
+</head>
+<body>
+<!-- Sprite de ícones (traço 1.8, 24x24, consistentes) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-lang" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 15c-1.5 1.3-2 4-2 6 2 0 4.7-.5 6-2"/><path d="M9 15l-3-3c1-4 4.5-8.5 12-9-.5 7.5-5 11-9 12z"/><circle cx="14.5" cy="9.5" r="1.5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M4 7h16"/><path d="M4 7l-3 7a3.5 3.5 0 0 0 6 0L4 7zM20 7l-3 7a3.5 3.5 0 0 0 6 0l-3-7z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 9l5 3-5 3z"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 10a4 4 0 0 1 0 8H7z"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="2.5"/><path d="M4 5.5v13c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-13M4 12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3h0a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3 3 3 0 0 1-3-3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 18a9 9 0 1 1 16 0"/><path d="M12 13l4-4"/><circle cx="12" cy="13" r="1.3"/></symbol>
+  <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></symbol>
+  <symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M6 14h.01M18 14h.01M9 14h6"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-panels" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></symbol>
+  <symbol id="i-scroll" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="6"/><path d="M12 7v4"/></symbol>
+</svg>
+
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <a class="brand" href="#inicio" data-nav="inicio"><span class="mono">FM</span><span class="brand-txt">Fernando Mizukami</span></a>
+    <ul id="nav-menu">
+      <li><a href="#inicio" data-nav="inicio">Início</a></li>
+      <li><a href="#sobre" data-nav="sobre">Sobre</a></li>
+      <li><a href="#projetos" data-nav="projetos">Projetos</a></li>
+      <li><a href="#demos" data-nav="demos">Demos</a></li>
+      <li><a href="#arquitetura" data-nav="arquitetura">Arquitetura</a></li>
+      <li><a href="#stack" data-nav="stack">Skills</a></li>
+      <li><a href="#contato" data-nav="contato">Contato</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="mode-btn" id="mode-btn" type="button" aria-pressed="true" title="Alternar entre modo app (uma tela) e página contínua">
+        <svg class="i ico-app"><use href="#i-panels"/></svg><svg class="i ico-scroll"><use href="#i-scroll"/></svg><span id="mode-label">Modo app</span>
+      </button>
+      <button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu"><svg class="i"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div class="nav-progress" aria-hidden="true"><span id="nav-progress"></span></div>
+</nav>
+<main id="conteudo" tabindex="-1">
+
+<section class="hero panel" id="inicio" data-title="Início" aria-label="Início">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Candidatura · Trainee Next AI · Grupo OLX</span>
+      <h1 tabindex="-1">Construo produtos de software <span class="grad">com IA aplicada</span> — do problema real ao app no ar.</h1>
+      <p class="lead">Sou Fernando Mizukami, desenvolvedor de software independente e fundador da <b>Lara Nexus</b>. Venho de finanças, vendas e corretagem de imóveis — e hoje transformo essa vivência de negócio em sistemas que resolvem dores concretas.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projetos"><svg class="i"><use href="#i-rocket"/></svg>Ver projetos</a>
+        <a class="btn" href="#demos"><svg class="i"><use href="#i-play"/></svg>Demos interativas</a>
+        <a class="btn" href="https://github.com/fernandomzkp-droid" target="_blank" rel="noopener"><svg class="i"><use href="#i-code"/></svg>GitHub</a>
+      </div>
+      <div class="facts">
+        <span><svg class="i"><use href="#i-pin"/></svg>São José do Rio Preto / Ibirá · SP</span>
+        <span><svg class="i"><use href="#i-lang"/></svg>Inglês intermediário</span>
+        <span><svg class="i"><use href="#i-book"/></svg>Cursando Direito (Anhanguera)</span>
+      </div>
+    </div>
+    <div class="hero-card reveal" aria-label="Resumo do candidato em formato de código">
+      <div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="c">// candidato.ts</span>
+<span class="k">const</span> fernando = {
+  papel: <span class="s">"Dev de software independente"</span>,
+  fundador: <span class="s">"Lara Nexus"</span>,
+  foco: [<span class="s">"IA aplicada"</span>, <span class="s">"SaaS"</span>, <span class="s">"produto"</span>],
+  origem: [<span class="s">"finanças"</span>, <span class="s">"vendas"</span>, <span class="s">"imóveis"</span>],
+  noAr: <span class="s">"lara-juris.pages.dev"</span>,
+  objetivo: <span class="s">"Trainee Next AI · OLX"</span>,
+};</pre>
+    </div>
+  </div>
+</section>
+
+<section id="sobre" class="alt panel" data-title="Sobre">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="kicker">Sobre</div>
+      <h2 tabindex="-1">Negócio primeiro, código em seguida.</h2>
+      <p>Migrei de finanças e vendas para tecnologia. Antes de programar, vendi, negociei e atuei com corretagem de imóveis — o que me deu algo raro em quem está começando em tech: entender como o usuário final decide, compra e usa um produto.</p>
+      <p>Hoje desenvolvo de forma independente, do protótipo ao deploy: frontend em React, APIs em Python, banco gerenciado, rotinas agendadas e segurança desde o início (2FA, dados sensíveis cifrados). Paralelamente, curso Direito — e foi daí que nasceu o Lara Juris.</p>
+      <p>O Next AI une as duas coisas que mais me motivam: IA aplicada a problemas reais e um marketplace onde imóveis, vendas e confiança são o centro do negócio.</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="tl"><div class="ico"><svg class="i"><use href="#i-chart"/></svg></div><div><b>Finanças & vendas</b><span>Base comercial: metas, negociação e relacionamento com cliente.</span></div></div>
+      <div class="tl"><div class="ico"><svg class="i"><use href="#i-home"/></svg></div><div><b>Vendas e corretagem de imóveis</b><span>Contato direto com a jornada de quem compra e vende imóvel.</span></div></div>
+      <div class="tl"><div class="ico"><svg class="i"><use href="#i-code"/></svg></div><div><b>Desenvolvedor de software independente</b><span>Produtos SaaS completos, do frontend ao banco e ao deploy.</span></div></div>
+      <div class="tl"><div class="ico"><svg class="i"><use href="#i-spark"/></svg></div><div><b>Fundador · Lara Nexus</b><span>Funcionários digitais de IA especializados (em especificação/protótipo).</span></div></div>
+      <div class="tl"><div class="ico"><svg class="i"><use href="#i-scale"/></svg></div><div><b>Direito · Anhanguera (cursando)</b><span>Domínio que inspirou o Lara Juris.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projetos" class="panel" data-title="Projetos">
+  <div class="wrap proj-layout">
+    <div class="proj-side">
+      <div class="sec-head reveal">
+        <div class="kicker">Projetos selecionados</div>
+        <h2 tabindex="-1">Quatro projetos, um fio condutor: software que resolve operação real.</h2>
+        <p>Cada card indica o status verdadeiro do projeto. Onde o projeto é protótipo ou demonstração, isso está dito.</p>
+      </div>
+      <div class="proj-list" role="tablist" aria-label="Projetos" aria-orientation="vertical">
+        <button class="pl-item" role="tab" id="pt-nexus" aria-controls="proj-nexus" aria-selected="true"><span class="pl-logo" style="background:linear-gradient(135deg,#1d4ed8,#6366f1)"><svg class="i"><use href="#i-spark"/></svg></span><span><b>Lara Nexus</b><small>SaaS de IA · protótipo</small></span></button>
+        <button class="pl-item" role="tab" id="pt-juris" aria-controls="proj-juris" aria-selected="false" tabindex="-1"><span class="pl-logo" style="background:linear-gradient(135deg,#0f172a,#334155)"><svg class="i"><use href="#i-scale"/></svg></span><span><b>Lara Juris</b><small>SaaS jurídico · no ar</small></span></button>
+        <button class="pl-item" role="tab" id="pt-faruk" aria-controls="proj-faruk" aria-selected="false" tabindex="-1"><span class="pl-logo" style="background:linear-gradient(135deg,#ea580c,#f59e0b)"><svg class="i"><use href="#i-briefcase"/></svg></span><span><b>Faruk Ops</b><small>Restaurante · demonstração</small></span></button>
+        <button class="pl-item" role="tab" id="pt-fep" aria-controls="proj-fep" aria-selected="false" tabindex="-1"><span class="pl-logo" style="background:linear-gradient(135deg,#0e7490,#0ea5e9)"><svg class="i"><use href="#i-layout"/></svg></span><span><b>FeP</b><small>Documentação em preparação</small></span></button>
+        <div class="pl-sep">Extra · projeto pessoal</div>
+        <button class="pl-item" role="tab" id="pt-typing" aria-controls="proj-typing" aria-selected="false" tabindex="-1"><span class="pl-logo" style="background:linear-gradient(135deg,#7c3aed,#0d9488)"><svg class="i"><use href="#i-keyboard"/></svg></span><span><b>Typing Arena</b><small>Jogo de digitação · no ar</small></span></button>
+      </div>
+      <p class="pl-hint">Use ↑ ↓ para trocar de projeto.</p>
+    </div>
+    <div class="proj-stage">
+
+
+      <!-- LARA NEXUS -->
+      <article class="proj" id="proj-nexus" role="tabpanel" aria-labelledby="pt-nexus" tabindex="0">
+        <div class="proj-top">
+          <div class="logo" style="background:linear-gradient(135deg,#1d4ed8,#6366f1)">
+            <svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l11 6.3v13.4L16 29 5 22.7V9.3z" opacity=".55"/><circle cx="16" cy="16" r="3.2" fill="#fff" stroke="none"/><circle cx="16" cy="8.5" r="1.8"/><circle cx="22.5" cy="20" r="1.8"/><circle cx="9.5" cy="20" r="1.8"/><path d="M16 10.3v2.5M20.9 19l-2.2-1.3M11.1 19l2.2-1.3"/></svg>
+          </div>
+          <div><h3>Lara Nexus</h3><span class="status st-proto">Especificação / protótipo</span></div>
+        </div>
+        <p>SaaS de <b>funcionários digitais de IA especializados</b>: o cliente descreve um objetivo, a plataforma organiza o trabalho em missões, pede aprovação humana e mede o resultado.</p>
+        <ul class="feat">
+          <li><svg class="i"><use href="#i-check"/></svg>Agentes especializados por função, em vez de um chatbot genérico</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Fluxo de missão: objetivo → plano → aprovação → execução → medição</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Humano no controle: nada é executado sem autorização</li>
+        </ul>
+        <div class="chips"><span class="chip">IA generativa</span><span class="chip">agentes</span><span class="chip">SaaS</span><span class="chip">produto</span></div>
+        <div class="value"><b>Valor para o Next AI</b>Mostra visão de produto de IA com governança — exatamente o tipo de pensamento necessário para levar IA a escala num marketplace.</div>
+        <div class="proj-actions">
+          <button class="btn sm primary" data-preview="demos/lara-nexus.html" data-title="Lara Nexus · protótipo conceitual"><svg class="i"><use href="#i-play"/></svg>Abrir demo</button>
+          <a class="btn sm" href="#arquitetura"><svg class="i"><use href="#i-layout"/></svg>Arquitetura</a>
+        </div>
+      </article>
+
+      <!-- LARA JURIS -->
+      <article class="proj" id="proj-juris" role="tabpanel" aria-labelledby="pt-juris" tabindex="0">
+        <div class="proj-top">
+          <div class="logo" style="background:linear-gradient(135deg,#0f172a,#334155)">
+            <svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 5v21M10 26h12M6.5 10h19"/><circle cx="16" cy="5.5" r="1.4" fill="#93c5fd" stroke="none"/><path d="M6.5 10L3 17.5a3.6 3.6 0 0 0 7 0L6.5 10zM25.5 10L22 17.5a3.6 3.6 0 0 0 7 0L25.5 10z" stroke="#93c5fd"/></svg>
+          </div>
+          <div><h3>Lara Juris</h3><span class="status st-live">No ar · lara-juris.pages.dev</span></div>
+        </div>
+        <p>SaaS jurídico para <b>gestão de escritório de advocacia</b>: controle de prazos, acervo de clientes e alertas automáticos, com segurança tratada como requisito, não como detalhe.</p>
+        <ul class="feat">
+          <li><svg class="i"><use href="#i-check"/></svg>Autenticação em dois fatores (2FA)</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Controle de prazos com rotina agendada (Cloudflare Worker + cron) e e-mail via Resend</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Acervo com CPF/CNPJ cifrados no banco</li>
+        </ul>
+        <div class="chips"><span class="chip">React 19</span><span class="chip">Vite</span><span class="chip">Tailwind v4</span><span class="chip">FastAPI</span><span class="chip">Neon Postgres</span><span class="chip">Cloudflare</span><span class="chip">Vercel</span></div>
+        <div class="value"><b>Valor para o Next AI</b>Produto full-stack real em produção, com dados sensíveis, proteção de dados desde o design e infraestrutura serverless — base sólida para ferramentas internas e produtos de IA.</div>
+        <div class="proj-actions">
+          <button class="btn sm primary" data-preview="demos/lara-juris.html" data-title="Lara Juris · demonstração da interface"><svg class="i"><use href="#i-play"/></svg>Abrir demo</button>
+          <a class="btn sm" href="https://lara-juris.pages.dev" target="_blank" rel="noopener"><svg class="i"><use href="#i-ext"/></svg>App no ar</a>
+        </div>
+      </article>
+
+      <!-- FAruk OPS -->
+      <article class="proj" id="proj-faruk" role="tabpanel" aria-labelledby="pt-faruk" tabindex="0">
+        <div class="proj-top">
+          <div class="logo" style="background:linear-gradient(135deg,#ea580c,#f59e0b)">
+            <svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="6" width="18" height="22" rx="3"/><path d="M12 6V4.5h8V6"/><path d="M11.5 13h9M11.5 17.5h9M11.5 22h5"/><circle cx="21.5" cy="22" r="1.3" fill="#fff" stroke="none"/></svg>
+          </div>
+          <div><h3>Faruk Ops</h3><span class="status st-demo">Demonstração</span></div>
+        </div>
+        <p><b>Faruk Operations OS</b>: demonstração de gestão operacional para um restaurante, com <b>pedidos simulados</b>. Não é sistema em produção nem contrato fechado.</p>
+        <ul class="feat">
+          <li><svg class="i"><use href="#i-check"/></svg>Fluxo de pedidos da entrada à entrega, pensado para o balcão e a cozinha</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Protótipos em versões web (HTML) e Android, além de um demo em Java</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Construído para validar a ideia com o dono do negócio antes de escalar</li>
+        </ul>
+        <div class="chips"><span class="chip">HTML/JS</span><span class="chip">Android</span><span class="chip">Java</span><span class="chip">operações</span></div>
+        <div class="value"><b>Valor para o Next AI</b>Prototipagem rápida orientada ao cliente: transformar a rotina de um pequeno negócio em fluxo digital — o mesmo raciocínio de quem anuncia e vende no OLX.</div>
+        <div class="proj-actions">
+          <button class="btn sm primary" data-preview="demos/faruk-ops.html" data-title="Faruk Ops · demonstração (pedidos simulados)"><svg class="i"><use href="#i-play"/></svg>Abrir demo</button>
+        </div>
+      </article>
+
+      <!-- FeP -->
+      <article class="proj" id="proj-fep" role="tabpanel" aria-labelledby="pt-fep" tabindex="0">
+        <div class="proj-top">
+          <div class="logo" style="background:linear-gradient(135deg,#0e7490,#0ea5e9)">
+            <svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4l11 5.5-11 5.5L5 9.5z"/><path d="M5 15.5L16 21l11-5.5" opacity=".8"/><path d="M5 21.5L16 27l11-5.5" opacity=".55"/></svg>
+          </div>
+          <div><h3>FeP</h3><span class="status st-doc">Documentação em preparação</span></div>
+        </div>
+        <p>Projeto em desenvolvimento por Fernando. O repositório ainda não está público no GitHub <span class="chip">fernandomzkp-droid</span>, por isso escopo, stack e demonstração serão apresentados diretamente na entrevista.</p>
+        <ul class="feat">
+          <li><svg class="i"><use href="#i-info"/></svg>Sem funcionalidades listadas aqui para não antecipar nada que ainda não esteja documentado</li>
+          <li><svg class="i"><use href="#i-info"/></svg>Detalhes disponíveis sob demanda do recrutador</li>
+        </ul>
+        <div class="chips"><span class="chip">em andamento</span></div>
+        <div class="value"><b>Valor para o Next AI</b>Transparência: o portfólio mostra apenas o que está comprovado — postura que levo para qualquer produto de IA.</div>
+      </article>
+
+      <!-- TYPING ARENA (extra) -->
+      <article class="proj" id="proj-typing" role="tabpanel" aria-labelledby="pt-typing" tabindex="0">
+        <div class="proj-top">
+          <div class="logo" style="background:linear-gradient(135deg,#7c3aed,#0d9488)">
+            <svg viewBox="0 0 32 32" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="26" height="15" rx="3.5"/><path d="M8 14h.01M12 14h.01M16 14h.01M20 14h.01M24 14h.01M8 19h.01M24 19h.01M11.5 19h9"/><path d="M16 4.5v2.5" stroke="#5eead4"/><circle cx="16" cy="4" r="1.2" fill="#5eead4" stroke="none"/></svg>
+          </div>
+          <div><h3>Typing Arena</h3><span class="status st-live">No ar · typing-arena.pages.dev</span></div>
+        </div>
+        <p>Jogo de <b>digitação e reflexo</b> que roda no navegador: um único arquivo HTML/CSS/JS, com 8 modos, trilha sincronizada à música e ranking online.</p>
+        <ul class="feat">
+          <li><svg class="i"><use href="#i-check"/></svg>8 modos: Velocidade 30s/60s (PPM, precisão e teclas mais erradas, em PT-BR), Chuva de Palavras, Eficiência, Reação (ms + APM), Esquiva, Lançamento de Habilidades e Combo Digitar + Desviar</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Web Audio: análise da música (FFT, BPM, batidas, seções) para os alvos nascerem no ritmo</li>
+          <li><svg class="i"><use href="#i-check"/></svg>Ranking global por API, com bloqueio de pontuação acima do limite plausível; recordes, conquistas e temas salvos localmente</li>
+        </ul>
+        <div class="chips"><span class="chip">HTML/CSS/JS</span><span class="chip">Canvas</span><span class="chip">Web Audio API</span><span class="chip">Cloudflare Pages</span><span class="chip">API de ranking</span></div>
+        <div class="value"><b>Valor para o Next AI</b>Mostra engenharia de front-end com tempo real (áudio, animação, input em ms), métricas de desempenho do usuário e cuidado com antifraude no ranking.</div>
+        <div class="proj-actions">
+          <a class="btn sm primary" href="#demos" data-demo="typing"><svg class="i"><use href="#i-play"/></svg>Jogar na aba Demos</a>
+          <a class="btn sm" href="https://typing-arena.pages.dev/" target="_blank" rel="noopener"><svg class="i"><use href="#i-ext"/></svg>Abrir o jogo</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="demos" class="alt panel" data-title="Demos">
+  <div class="wrap demo-layout">
+    <div class="demo-side">
+      <div class="sec-head reveal">
+        <div class="kicker">Demos interativas · HTML dentro de HTML</div>
+        <h2 tabindex="-1">Clique, navegue, teste — direto nesta página.</h2>
+        <p>Cada aba carrega o projeto dentro de um <code>&lt;iframe&gt;</code>: três mocks interativos com dados fictícios e o Typing Arena real, ao vivo.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Demos dos projetos" aria-orientation="vertical">
+        <button class="tab" role="tab" id="tab-juris" aria-controls="demo-panel" aria-selected="true" data-demo-id="juris" data-src="demos/lara-juris.html" data-url="lara-juris · demo da interface (dados fictícios)"><svg class="i"><use href="#i-scale"/></svg><span>Lara Juris<small>mock da interface</small></span></button>
+        <button class="tab" role="tab" id="tab-nexus" aria-controls="demo-panel" aria-selected="false" tabindex="-1" data-demo-id="nexus" data-src="demos/lara-nexus.html" data-url="lara-nexus · protótipo conceitual (sem código-fonte)"><svg class="i"><use href="#i-spark"/></svg><span>Lara Nexus<small>protótipo conceitual</small></span></button>
+        <button class="tab" role="tab" id="tab-faruk" aria-controls="demo-panel" aria-selected="false" tabindex="-1" data-demo-id="faruk" data-src="demos/faruk-ops.html" data-url="faruk-ops · demonstração com pedidos simulados"><svg class="i"><use href="#i-briefcase"/></svg><span>Faruk Ops<small>pedidos simulados</small></span></button>
+        <button class="tab" role="tab" id="tab-typing" aria-controls="demo-panel" aria-selected="false" tabindex="-1" data-demo-id="typing" data-live="https://typing-arena.pages.dev/" data-url="typing-arena.pages.dev · jogo real, ao vivo"><svg class="i"><use href="#i-keyboard"/></svg><span>Typing Arena<small>jogo real · ao vivo</small></span></button>
+      </div>
+      <div class="show-note"><svg class="i"><use href="#i-info"/></svg><span>Lara Juris, Lara Nexus e Faruk Ops são mockups feitos para este portfólio, sem código-fonte dos produtos nem dados reais. O Typing Arena é o jogo publicado, carregado ao vivo só quando você pede.</span></div>
+    </div>
+    <div class="showcase reveal" id="demo-panel" role="tabpanel" aria-labelledby="tab-juris">
+      <div class="browser">
+        <div class="chrome"><div class="dots"><i></i><i></i><i></i></div><div class="url" id="demo-url">lara-juris · demo da interface (dados fictícios)</div><a class="open" id="demo-open" href="demos/lara-juris.html" target="_blank" rel="noopener">Nova aba ↗</a></div>
+        <div class="frame-wrap">
+          <iframe id="demo-frame" title="Demo interativa: Lara Juris" loading="lazy"></iframe>
+          <div class="frame-gate" id="frame-gate" hidden>
+            <div class="gate-card">
+              <span class="pl-logo big" style="background:linear-gradient(135deg,#7c3aed,#0d9488)"><svg class="i"><use href="#i-keyboard"/></svg></span>
+              <b>Typing Arena · jogo publicado</b>
+              <p>Carrega o site real (typing-arena.pages.dev, ~10 MB com trilha e efeitos). Clique dentro do jogo para dar foco ao teclado — melhor em computador com teclado físico.</p>
+              <button class="btn primary" id="gate-load" type="button"><svg class="i"><use href="#i-play"/></svg>Carregar e jogar aqui</button>
+              <a class="btn" href="https://typing-arena.pages.dev/" target="_blank" rel="noopener"><svg class="i"><use href="#i-ext"/></svg>Abrir em nova aba</a>
+            </div>
+          </div>
+          <div class="frame-loading" id="frame-loading" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="arquitetura" class="panel" data-title="Arquitetura">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Arquitetura</div>
+      <h2 tabindex="-1">Como os produtos são montados.</h2>
+      <p>Visão de alto nível. Lara Juris reflete a stack real em produção; Lara Nexus mostra apenas o fluxo conceitual.</p>
+    </div>
+    <div class="arch-title reveal"><svg class="i"><use href="#i-scale"/></svg>Lara Juris — stack em produção</div>
+    <div class="arch reveal">
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-layout"/></svg></div><b>Frontend</b><span>Vite · React 19 · Tailwind v4<br>Cloudflare Pages</span></div>
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-server"/></svg></div><b>API</b><span>FastAPI (Python)<br>Vercel</span></div>
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-db"/></svg></div><b>Banco</b><span>Neon Postgres<br>região São Paulo</span></div>
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-clock"/></svg></div><b>Rotinas</b><span>Cloudflare Worker<br>com cron</span></div>
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-mail"/></svg></div><b>Notificações</b><span>E-mail via Resend</span></div>
+    </div>
+    <div class="arch-title reveal"><svg class="i"><use href="#i-spark"/></svg>Lara Nexus — fluxo conceitual de uma missão</div>
+    <div class="arch reveal">
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-target"/></svg></div><b>Objetivo</b><span>o cliente descreve o que precisa</span></div>
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-brain"/></svg></div><b>Plano</b><span>a missão é quebrada em tarefas</span></div>
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-shield"/></svg></div><b>Aprovação</b><span>humano autoriza antes de executar</span></div>
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-users"/></svg></div><b>Execução</b><span>funcionários digitais especializados</span></div>
+      <div class="node"><div class="ico"><svg class="i"><use href="#i-gauge"/></svg></div><b>Medição</b><span>resultado verificado e registrado</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="stack" class="alt panel" data-title="Skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Skills & stack</div>
+      <h2 tabindex="-1">Ferramentas que uso no dia a dia.</h2>
+    </div>
+    <div class="skills">
+      <div class="skill reveal"><div class="ico"><svg class="i"><use href="#i-layout"/></svg></div><h4>Frontend</h4><div class="chips"><span class="chip">React 19</span><span class="chip">Vite</span><span class="chip">TypeScript</span><span class="chip">Tailwind v4</span><span class="chip">HTML/CSS/JS</span></div></div>
+      <div class="skill reveal"><div class="ico"><svg class="i"><use href="#i-server"/></svg></div><h4>Backend & dados</h4><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL (Neon)</span><span class="chip">APIs REST</span></div></div>
+      <div class="skill reveal"><div class="ico"><svg class="i"><use href="#i-cloud"/></svg></div><h4>Cloud & DevOps</h4><div class="chips"><span class="chip">Cloudflare Pages</span><span class="chip">Workers + cron</span><span class="chip">Vercel</span><span class="chip">Docker</span><span class="chip">Git/GitHub</span></div></div>
+      <div class="skill reveal"><div class="ico"><svg class="i"><use href="#i-brain"/></svg></div><h4>IA aplicada</h4><div class="chips"><span class="chip">agentes de IA</span><span class="chip">LLMs</span><span class="chip">prompting</span><span class="chip">humano no loop</span></div></div>
+      <div class="skill reveal"><div class="ico"><svg class="i"><use href="#i-shield"/></svg></div><h4>Segurança</h4><div class="chips"><span class="chip">2FA</span><span class="chip">criptografia de dados sensíveis</span><span class="chip">proteção de dados</span></div></div>
+      <div class="skill reveal"><div class="ico"><svg class="i"><use href="#i-briefcase"/></svg></div><h4>Negócio</h4><div class="chips"><span class="chip">vendas</span><span class="chip">finanças</span><span class="chip">mercado imobiliário</span><span class="chip">noções de Direito</span><span class="chip">inglês intermediário</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="panel" data-title="Contato">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <div class="kicker" style="color:#7dd3fc">Contato</div>
+        <h2 tabindex="-1">Vamos conversar sobre o Next AI.</h2>
+        <p>Fico à disposição para apresentar os projetos ao vivo, incluindo o FeP e a arquitetura da Lara Nexus em uma conversa técnica.</p>
+      </div>
+      <div class="handles">
+        <a class="handle" href="https://github.com/fernandomzkp-droid" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+          <div>github.com/fernandomzkp-droid<small>GitHub</small></div></a>
+        <a class="handle" href="https://x.com/MizukamiDev" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.96 6.82H1.68l7.73-8.84L1.25 2.25h6.82l4.71 6.23 5.46-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/></svg>
+          <div>@MizukamiDev<small>X (Twitter)</small></div></a>
+        <a class="handle" href="https://instagram.com/fernando_mizukami" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          <div>@fernando_mizukami<small>Instagram</small></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="pager" id="pager" aria-label="Navegação entre seções">
+  <button type="button" id="pg-prev" aria-label="Seção anterior"><svg class="i"><use href="#i-chev-l"/></svg></button>
+  <div class="pg-mid"><span id="pg-title">Início</span><span class="pg-dots" id="pg-dots"></span></div>
+  <button type="button" id="pg-next" aria-label="Próxima seção"><svg class="i"><use href="#i-chev-r"/></svg></button>
+</div>
+<div class="sr-only" aria-live="polite" id="live"></div>
+
+<footer>© <span id="year"></span> Fernando Mizukami · Portfólio independente para a candidatura ao Trainee Next AI do Grupo OLX. Não é um material oficial do Grupo OLX.</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-box">
+    <div class="modal-head"><b id="modal-title">Preview</b><button id="modal-close" aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button></div>
+    <iframe id="modal-frame" title="Preview interativo do projeto" src="about:blank"></iframe>
+  </div>
+</div>
+<template id="tpl-lara-juris"><!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lara Juris · demo da interface</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f8fafc;color:#0f172a;font-size:14px}
+svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.banner{background:#fef3c7;color:#92400e;font-size:12px;text-align:center;padding:5px}
+.app{display:flex;min-height:calc(100vh - 26px)}
+aside{width:210px;background:#0f172a;color:#cbd5e1;padding:18px 12px;flex:none}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:16px;padding:0 8px 18px}
+.logo span{width:32px;height:32px;border-radius:9px;background:#1e293b;display:grid;place-items:center;color:#93c5fd}
+aside button{all:unset;display:flex;align-items:center;gap:10px;width:100%;box-sizing:border-box;padding:10px 12px;border-radius:9px;cursor:pointer;margin-bottom:3px;color:#cbd5e1}
+aside button:hover{background:#1e293b}aside button.on{background:#2563eb;color:#fff}
+main{flex:1;padding:22px 26px;min-width:0}
+h1{font-size:21px;margin:0 0 4px;letter-spacing:-.02em}.sub{color:#64748b;margin:0 0 18px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:14px}.kpi small{color:#64748b}.kpi b{display:block;font-size:24px;margin-top:4px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px;margin-bottom:14px}
+.card h3{margin:0 0 12px;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.filters{display:flex;gap:6px}.filters button{border:1px solid #e2e8f0;background:#fff;border-radius:8px;padding:5px 10px;cursor:pointer;font:inherit;font-size:12.5px}.filters button.on{background:#0f172a;color:#fff;border-color:#0f172a}
+table{width:100%;border-collapse:collapse}th{text-align:left;color:#64748b;font-weight:600;font-size:12px;padding:8px;border-bottom:1px solid #e2e8f0}td{padding:10px 8px;border-bottom:1px solid #f1f5f9}td.mono{white-space:nowrap;font-size:12.5px}
+.pill{font-size:11.5px;font-weight:600;padding:3px 9px;border-radius:999px}.r{background:#fee2e2;color:#b91c1c}.y{background:#fef3c7;color:#b45309}.g{background:#dcfce7;color:#15803d}
+.done td{text-decoration:line-through;color:#94a3b8}
+input[type=checkbox]{accent-color:#2563eb;width:16px;height:16px;cursor:pointer}
+.mono{font-family:ui-monospace,Menlo,monospace}
+.btn{border:0;background:#2563eb;color:#fff;border-radius:9px;padding:9px 14px;font:inherit;font-weight:600;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.btn.ghost{background:#f1f5f9;color:#0f172a}
+.view{display:none}.view.on{display:block}
+.otp{display:flex;gap:8px;margin:14px 0}.otp input{width:44px;height:50px;text-align:center;font-size:20px;border:1px solid #cbd5e1;border-radius:10px}
+.ok{color:#15803d;font-weight:600;display:none;align-items:center;gap:6px}.ok.on{display:flex}
+.cron{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;background:#0f172a;color:#a7f3d0;border-radius:10px;padding:12px;white-space:pre-wrap;min-height:90px}
+@media(max-width:700px){aside{width:64px}aside button span,.logo b{display:none}.kpis{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<div class="banner">Demonstração para portfólio · todos os nomes, processos e números são fictícios</div>
+<div class="app">
+<aside>
+  <div class="logo"><span><svg viewBox="0 0 24 24"><path d="M12 3v18M8 21h8M4 7h16M4 7l-3 6a3 3 0 0 0 6 0L4 7zM20 7l-3 6a3 3 0 0 0 6 0l-3-6z"/></svg></span><b>Lara Juris</b></div>
+  <button class="on" data-v="painel"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Painel</span></button>
+  <button data-v="prazos"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Prazos</span></button>
+  <button data-v="acervo"><svg viewBox="0 0 24 24"><path d="M4 7h16v13H4z"/><path d="M2 4h20v3H2zM10 11h4"/></svg><span>Acervo</span></button>
+  <button data-v="seg"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg><span>Segurança</span></button>
+</aside>
+<main>
+  <section class="view on" id="painel">
+    <h1>Bom dia, Dra. Exemplo</h1><p class="sub">Resumo do escritório (dados de demonstração)</p>
+    <div class="kpis"><div class="kpi"><small>Prazos hoje</small><b id="k-hoje">2</b></div><div class="kpi"><small>Próximos 7 dias</small><b>4</b></div><div class="kpi"><small>Clientes no acervo</small><b>4</b></div><div class="kpi"><small>Alertas por e-mail</small><b>Ativos</b></div></div>
+    <div class="card"><h3>Próximos prazos <button class="btn ghost" onclick="document.querySelector('[data-v=prazos]').click()">Ver todos →</button></h3><table><tbody id="mini"></tbody></table></div>
+    <div class="card"><h3>Rotina agendada de alertas <button class="btn ghost" id="run">▶ Simular execução do cron</button></h3><div class="cron" id="log">Aguardando… (no produto real, um Cloudflare Worker com cron dispara os alertas e o e-mail é enviado via Resend)</div></div>
+  </section>
+  <section class="view" id="prazos">
+    <div class="card"><h3>Controle de prazos <div class="filters"><button class="on" data-f="all">Todos</button><button data-f="r">Urgentes</button><button data-f="y">Esta semana</button><button data-f="g">Futuros</button></div></h3>
+    <table><thead><tr><th></th><th>Processo</th><th>Tarefa</th><th>Vencimento</th><th>Status</th></tr></thead><tbody id="tb"></tbody></table></div>
+  </section>
+  <section class="view" id="acervo">
+    <div class="card"><h3>Acervo de clientes <button class="btn ghost" id="mask">Mostrar documento (exemplo)</button></h3>
+    <table><thead><tr><th>Cliente</th><th>Tipo</th><th>Documento</th><th>Processos</th></tr></thead><tbody id="ac"></tbody></table>
+    <p class="sub" style="margin:12px 0 0">No produto, CPF/CNPJ ficam <b>cifrados no banco</b> e a interface exibe o dado mascarado por padrão. Os números abaixo são inválidos/fictícios.</p></div>
+  </section>
+  <section class="view" id="seg">
+    <div class="card" style="max-width:440px"><h3>Verificação em duas etapas (2FA)</h3>
+    <p class="sub" style="margin:0">Digite o código do app autenticador. <b>Na demo, use 123456.</b></p>
+    <div class="otp" id="otp"></div>
+    <button class="btn" id="ver">Verificar</button> <span class="ok" id="okmsg">✓ Sessão verificada</span><span id="err" style="color:#b91c1c;display:none;margin-left:8px">Código inválido</span></div>
+  </section>
+</main></div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+$$('aside button').forEach(b=>b.onclick=()=>{$$('aside button').forEach(x=>x.classList.toggle('on',x===b));$$('.view').forEach(v=>v.classList.toggle('on',v.id===b.dataset.v));});
+const P=[["0001234-56.2026.8.26.0000","Contestação","Hoje","r"],["0002345-67.2026.8.26.0000","Juntada de documentos","Hoje","r"],["0003456-78.2026.8.26.0000","Recurso","Em 3 dias","y"],["0004567-89.2026.8.26.0000","Audiência de conciliação","Em 5 dias","y"],["0005678-90.2026.8.26.0000","Manifestação","Em 12 dias","g"],["0006789-01.2026.8.26.0000","Memoriais","Em 20 dias","g"]];
+const L={r:"Urgente",y:"Esta semana",g:"No prazo"};let f="all";
+function draw(){$('#tb').innerHTML=P.filter(p=>f==="all"||p[3]===f).map((p,i)=>`<tr class="${p.done?'done':''}"><td><input type="checkbox" data-i="${P.indexOf(p)}" ${p.done?'checked':''}></td><td class="mono">${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td><td><span class="pill ${p[3]}">${L[p[3]]}</span></td></tr>`).join('');
+$$('#tb input').forEach(c=>c.onchange=()=>{P[c.dataset.i].done=c.checked;draw();$('#k-hoje').textContent=P.filter(p=>p[2]==="Hoje"&&!p.done).length;});}
+$('#mini').innerHTML=P.slice(0,4).map(p=>`<tr><td class="mono">${p[0]}</td><td>${p[1]}</td><td>${p[2]}</td><td><span class="pill ${p[3]}">${L[p[3]]}</span></td></tr>`).join('');
+$$('.filters button').forEach(b=>b.onclick=()=>{f=b.dataset.f;$$('.filters button').forEach(x=>x.classList.toggle('on',x===b));draw();});draw();
+const A=[["Cliente Exemplo A","PF","000.000.000-00",3],["Empresa Fictícia Ltda","PJ","00.000.000/0000-00",2],["Cliente Exemplo B","PF","111.111.111-11",1],["Comércio Demo ME","PJ","11.111.111/0001-11",1]];
+let show=false;function mask(d){return d.replace(/\d/g,'•')}
+function drawA(){$('#ac').innerHTML=A.map(a=>`<tr><td>${a[0]}</td><td>${a[1]}</td><td class="mono">${show?a[2]:mask(a[2])}</td><td>${a[3]}</td></tr>`).join('');$('#mask').textContent=show?'Ocultar documento':'Mostrar documento (exemplo)';}
+$('#mask').onclick=()=>{show=!show;drawA()};drawA();
+for(let i=0;i<6;i++){const x=document.createElement('input');x.maxLength=1;x.inputMode='numeric';x.oninput=()=>{if(x.value&&x.nextElementSibling)x.nextElementSibling.focus()};$('#otp').appendChild(x)}
+$('#ver').onclick=()=>{const c=$$('#otp input').map(i=>i.value).join('');const ok=c==='123456';$('#okmsg').classList.toggle('on',ok);$('#err').style.display=ok?'none':'inline'};
+$('#run').onclick=()=>{const lines=["[cron] verificando prazos…","[db] consulta: prazos vencendo em até 3 dias","[alerta] 2 prazos para hoje · 2 nos próximos dias","[e-mail] resumo enviado ao responsável (simulado)","[ok] rotina concluída"];$('#log').textContent='';lines.forEach((l,i)=>setTimeout(()=>{$('#log').textContent+=l+"\n"},i*450));};
+</script></body></html>
+</template>
+<template id="tpl-lara-nexus"><!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lara Nexus · protótipo conceitual</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1220;color:#e2e8f0;font-size:14px;min-height:100vh}
+svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.banner{background:#1e293b;color:#94a3b8;font-size:12px;text-align:center;padding:5px}
+header{display:flex;align-items:center;gap:12px;padding:16px 24px;border-bottom:1px solid #1e293b}
+.mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#1d4ed8,#6366f1);display:grid;place-items:center}
+header b{font-size:16px}header small{color:#64748b;display:block;font-size:12px}
+.wrap{padding:22px 24px;max-width:980px;margin:0 auto}
+h2{font-size:15px;color:#94a3b8;font-weight:600;margin:0 0 12px;text-transform:uppercase;letter-spacing:.08em}
+.agents{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:22px}
+.agent{background:#111a2e;border:1px solid #1e293b;border-radius:14px;padding:14px;cursor:pointer;transition:.15s}
+.agent:hover{border-color:#334155}.agent.on{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.25)}
+.agent .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;margin-bottom:8px}
+.agent b{display:block}.agent span{color:#94a3b8;font-size:12.5px}
+.goal{display:flex;gap:10px;margin-bottom:22px}
+.goal input{flex:1;background:#111a2e;border:1px solid #1e293b;color:#e2e8f0;border-radius:12px;padding:12px 14px;font:inherit}
+.btn{border:0;background:#4f46e5;color:#fff;border-radius:12px;padding:12px 16px;font:inherit;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.btn:disabled{opacity:.4;cursor:not-allowed}.btn.ok{background:#059669}.btn.ghost{background:#1e293b}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:18px}
+.step{background:#111a2e;border:1px solid #1e293b;border-radius:12px;padding:10px;text-align:center;font-size:12.5px;color:#64748b;transition:.2s}
+.step svg{display:block;margin:0 auto 6px}
+.step.active{border-color:#6366f1;color:#c7d2fe}.step.done{border-color:#065f46;color:#6ee7b7;background:#052e2b}
+.panel{background:#111a2e;border:1px solid #1e293b;border-radius:14px;padding:18px;min-height:170px}
+.task{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid #1e293b}.task:last-child{border:0}
+.task i{width:8px;height:8px;border-radius:50%;background:#334155;flex:none}.task.run i{background:#f59e0b}.task.fin i{background:#10b981}
+.muted{color:#64748b}
+.meter{height:8px;background:#1e293b;border-radius:99px;overflow:hidden;margin:10px 0}.meter div{height:100%;width:0;background:linear-gradient(90deg,#6366f1,#22d3ee);transition:width .5s}
+@media(max-width:700px){.agents{grid-template-columns:1fr}.steps{grid-template-columns:repeat(5,1fr)}.step span{display:none}}
+</style></head><body>
+<div class="banner">Protótipo conceitual para portfólio · ilustra o fluxo do produto · não contém código-fonte nem dados reais</div>
+<header><div class="mark"><svg viewBox="0 0 24 24" stroke="#fff"><path d="M12 2.5l8.5 4.9v9.2L12 21.5l-8.5-4.9V7.4z" opacity=".6"/><circle cx="12" cy="12" r="2.4" fill="#fff" stroke="none"/></svg></div><div><b>Lara Nexus</b><small>Funcionários digitais de IA especializados</small></div></header>
+<div class="wrap">
+  <h2>1 · Escolha o funcionário digital</h2>
+  <div class="agents" id="agents"></div>
+  <h2>2 · Descreva o objetivo</h2>
+  <div class="goal"><input id="goal" placeholder="Ex.: organizar as respostas aos contatos recebidos nesta semana"><button class="btn" id="start" disabled>Criar missão</button></div>
+  <div class="steps" id="steps"></div>
+  <div class="panel" id="panel"><p class="muted">Escolha um funcionário digital e descreva um objetivo para ver como a missão é planejada, aprovada, executada e medida.</p></div>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const AG=[{n:"Atendimento",d:"responde e organiza contatos",c:"#0ea5e9",p:'<path d="M4 5h16v11H8l-4 4z"/>',t:["Ler contatos recebidos","Classificar por assunto e urgência","Redigir respostas sugeridas","Registrar pendências"]},
+{n:"Jurídico",d:"apoio a rotinas de escritório",c:"#6366f1",p:'<path d="M12 3v18M7 21h10M4 7h16"/>',t:["Levantar prazos da semana","Montar checklist de documentos","Preparar rascunho para revisão","Agendar lembretes"]},
+{n:"Vendas",d:"prospecção e follow-up",c:"#10b981",p:'<path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/>',t:["Organizar lista de leads","Sugerir mensagem de follow-up","Priorizar oportunidades","Resumir próximos passos"]}];
+const ST=[["Objetivo",'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/>'],["Plano",'<path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/>'],["Aprovação",'<path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/>'],["Execução",'<path d="M5 3l14 9-14 9z"/>'],["Medição",'<path d="M4 18a9 9 0 1 1 16 0"/><path d="M12 13l4-4"/>']];
+let sel=null;
+$('#agents').innerHTML=AG.map((a,i)=>`<div class="agent" data-i="${i}"><div class="ic" style="background:${a.c}22;color:${a.c}"><svg viewBox="0 0 24 24">${a.p}</svg></div><b>${a.n}</b><span>${a.d}</span></div>`).join('');
+document.querySelectorAll('.agent').forEach(el=>el.onclick=()=>{sel=AG[el.dataset.i];document.querySelectorAll('.agent').forEach(x=>x.classList.toggle('on',x===el));chk()});
+$('#goal').oninput=chk;function chk(){$('#start').disabled=!(sel&&$('#goal').value.trim())}
+function steps(k){$('#steps').innerHTML=ST.map((s,i)=>`<div class="step ${i<k?'done':i===k?'active':''}"><svg viewBox="0 0 24 24">${s[1]}</svg><span>${s[0]}</span></div>`).join('')}
+steps(-1);
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('#start').onclick=()=>{steps(1);$('#panel').innerHTML=`<b>Missão:</b> ${esc($('#goal').value)}<br><span class="muted">Responsável: funcionário digital de ${sel.n}</span><div style="margin:12px 0">${sel.t.map(t=>`<div class="task"><i></i>${t}</div>`).join('')}</div><button class="btn ok" id="ap">✓ Aprovar plano</button> <button class="btn ghost" id="rj">Ajustar</button>`;
+$('#rj').onclick=()=>{steps(-1);$('#panel').innerHTML='<p class="muted">Plano devolvido para ajuste — nada foi executado sem aprovação.</p>'};
+$('#ap').onclick=run;steps(2);};
+function run(){steps(3);$('#panel').innerHTML=`<b>Executando com autorização…</b><div class="meter"><div id="m"></div></div>`+sel.t.map((t,i)=>`<div class="task" id="t${i}"><i></i>${t}</div>`).join('');
+sel.t.forEach((t,i)=>{setTimeout(()=>{document.getElementById('t'+i).className='task run'},i*700);setTimeout(()=>{document.getElementById('t'+i).className='task fin';$('#m').style.width=((i+1)/sel.t.length*100)+'%';if(i===sel.t.length-1)done()},i*700+600)});}
+function done(){steps(5);$('#panel').insertAdjacentHTML('beforeend',`<p style="margin-top:14px"><b style="color:#6ee7b7">Medição:</b> ${sel.t.length} de ${sel.t.length} tarefas concluídas e registradas para revisão humana. <span class="muted">(simulação)</span></p>`)}
+</script></body></html>
+</template>
+<template id="tpl-faruk-ops"><!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faruk Ops · demonstração</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fffbf5;color:#1c1917;font-size:14px}
+svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.banner{background:#ffedd5;color:#9a3412;font-size:12px;text-align:center;padding:5px}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:#fff;border-bottom:1px solid #f5e6d3;flex-wrap:wrap;gap:10px}
+.brand{display:flex;align-items:center;gap:10px}.mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#ea580c,#f59e0b);display:grid;place-items:center;color:#fff}
+.brand b{font-size:16px}.brand small{display:block;color:#a8a29e;font-size:12px}
+.btn{border:0;background:#ea580c;color:#fff;border-radius:10px;padding:9px 14px;font:inherit;font-weight:600;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.stats{display:flex;gap:10px;padding:14px 22px;flex-wrap:wrap}
+.stat{background:#fff;border:1px solid #f5e6d3;border-radius:12px;padding:10px 14px;min-width:120px}.stat small{color:#a8a29e}.stat b{display:block;font-size:20px}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 22px 22px}
+.col{background:#fff;border:1px solid #f5e6d3;border-radius:14px;padding:12px;min-height:300px}
+.col h3{margin:0 0 10px;font-size:13px;display:flex;justify-content:space-between;align-items:center;text-transform:uppercase;letter-spacing:.06em;color:#78716c}
+.col h3 span{background:#f5f5f4;border-radius:99px;padding:1px 8px;font-size:12px}
+.order{border:1px solid #f5e6d3;border-left:4px solid var(--c);border-radius:10px;padding:10px;margin-bottom:8px;background:#fffdf9;animation:in .3s}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+.order b{display:flex;justify-content:space-between}.order small{color:#a8a29e}.order ul{margin:6px 0;padding-left:18px;color:#57534e}
+.order button{width:100%;border:1px solid #fed7aa;background:#fff7ed;color:#c2410c;border-radius:8px;padding:6px;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
+.order button:hover{background:#ffedd5}
+.tag{font-size:11px;font-weight:600;padding:2px 7px;border-radius:99px;background:#f5f5f4;color:#57534e}
+@media(max-width:760px){.board{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<div class="banner">Demonstração · pedidos simulados · não é sistema em produção</div>
+<header><div class="brand"><div class="mark"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 10h7M8.5 13.5h7M8.5 17h4"/></svg></div><div><b>Faruk Operations OS</b><small>Painel do salão e da cozinha</small></div></div>
+<button class="btn" id="new"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Simular novo pedido</button></header>
+<div class="stats"><div class="stat"><small>Em aberto</small><b id="s-open">0</b></div><div class="stat"><small>Entregues</small><b id="s-done">0</b></div><div class="stat"><small>Canal</small><b style="font-size:14px;margin-top:6px">Balcão · Mesa · Delivery</b></div></div>
+<div class="board" id="board"></div>
+<script>
+const COLS=[["novo","Novos","#3b82f6","Iniciar preparo"],["preparo","Em preparo","#f59e0b","Marcar pronto"],["pronto","Prontos","#10b981","Entregar"],["entregue","Entregues","#a8a29e",null]];
+const ITENS=["Prato do dia","Salada","Suco natural","Refrigerante","Sobremesa","Porção","Lanche"],CAN=["Mesa 4","Balcão","Delivery","Mesa 7","Mesa 2"];
+let n=100,O=[];
+function rnd(a){return a[Math.floor(Math.random()*a.length)]}
+function add(){const k=1+Math.floor(Math.random()*3),it=[];for(let i=0;i<k;i++)it.push((1+Math.floor(Math.random()*2))+"× "+rnd(ITENS));O.unshift({id:++n,c:rnd(CAN),it,s:0,t:new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})});draw()}
+function draw(){document.getElementById('board').innerHTML=COLS.map((c,ci)=>{const L=O.filter(o=>o.s===ci);return `<div class="col"><h3>${c[1]}<span>${L.length}</span></h3>${L.map(o=>`<div class="order" style="--c:${c[2]}"><b>#${o.id} <span class="tag">${o.c}</span></b><small>${o.t}</small><ul>${o.it.map(i=>`<li>${i}</li>`).join('')}</ul>${c[3]?`<button data-id="${o.id}">${c[3]} →</button>`:''}</div>`).join('')}</div>`}).join('');
+document.querySelectorAll('.order button').forEach(b=>b.onclick=()=>{const o=O.find(x=>x.id==b.dataset.id);o.s++;draw()});
+document.getElementById('s-open').textContent=O.filter(o=>o.s<3).length;document.getElementById('s-done').textContent=O.filter(o=>o.s===3).length;}
+document.getElementById('new').onclick=add;add();add();add();O[1].s=1;O[2].s=2;draw();
+</script></body></html>
+</template>
+<script>
+/* Portfólio Fernando Mizukami · navegação v2
+   - Modo app (padrão): cada seção é um painel; o menu troca o painel visível, sem rolar a página.
+   - Modo página: rolagem contínua com scroll suave + scroll-spy.
+   - Projetos e demos em abas acessíveis (setas, Home/End), com hash na URL (#projetos, #demos…). */
+(function(){
+  'use strict';
+  const d=document, root=d.documentElement, body=d.body;
+  root.classList.remove('no-js'); root.classList.add('js');
+  const $=(s,c=d)=>c.querySelector(s), $$=(s,c=d)=>[...c.querySelectorAll(s)];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const panels=$$('main > .panel'), ids=panels.map(p=>p.id);
+  const navLinks=$$('[data-nav]'), menu=$('#nav-menu'), menuBtn=$('.menu-btn');
+  const live=$('#live'), prog=$('#nav-progress');
+  const pgPrev=$('#pg-prev'), pgNext=$('#pg-next'), pgTitle=$('#pg-title'), pgDots=$('#pg-dots');
+  let current=ids[0], appMode=true;
+  try{appMode=(localStorage.getItem('fm-mode')||'app')==='app'}catch(e){}
+
+  /* ---------- pager dots ---------- */
+  panels.forEach((p,i)=>{const b=d.createElement('button');b.type='button';b.setAttribute('aria-label','Ir para '+p.dataset.title);b.addEventListener('click',()=>go(p.id,{focus:true}));pgDots.appendChild(b)});
+  const dots=$$('button',pgDots);
+
+  function markNav(id){
+    current=id; const i=ids.indexOf(id);
+    navLinks.forEach(a=>a.dataset.nav===id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
+    dots.forEach((b,j)=>j===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+    pgTitle.textContent=panels[i].dataset.title; pgPrev.disabled=i===0; pgNext.disabled=i===ids.length-1;
+    if(appMode) prog.style.width=((i+1)/ids.length*100)+'%';
+    if(id==='demos') ensureDemo();
+  }
+
+  /* ---------- navegação principal ---------- */
+  function go(id,{push=true,focus=false,smooth=true}={}){
+    if(!ids.includes(id)) id=ids[0];
+    const target=d.getElementById(id), from=ids.indexOf(current), to=ids.indexOf(id);
+    if(appMode){
+      body.classList.toggle('dir-back',to<from);
+      panels.forEach(p=>p.classList.toggle('active',p===target));
+      target.scrollTop=0;
+      fitPanel(target);
+    }else{
+      target.scrollIntoView({behavior:(smooth&&!reduce)?'smooth':'auto',block:'start'});
+    }
+    markNav(id);
+    const url='#'+id;
+    if(location.hash!==url){push?history.pushState({id},'',url):history.replaceState({id},'',url)}
+    live.textContent='Seção: '+target.dataset.title;
+    if(focus){const h=$('h1,h2',target); if(h) h.focus({preventScroll:!appMode?true:false})}
+    closeMenu();
+  }
+  // painel mais alto que a tela: alinhar ao topo em vez de centralizar
+  function fitPanel(p){p.classList.remove('tall');requestAnimationFrame(()=>{if(p.scrollHeight>p.clientHeight+2)p.classList.add('tall')})}
+  addEventListener('resize',()=>{if(appMode){const p=d.getElementById(current);p&&fitPanel(p)}},{passive:true});
+
+  d.addEventListener('click',e=>{
+    const a=e.target.closest('a[href^="#"]'); if(!a) return;
+    const id=a.getAttribute('href').slice(1);
+    if(a.dataset.demo){e.preventDefault();go('demos',{focus:false});selectDemo(tabs.find(t=>t.dataset.demoId===a.dataset.demo),true);return}
+    if(ids.includes(id)){e.preventDefault();go(id,{focus:true})}
+    else if(id==='conteudo'){e.preventDefault();const p=d.getElementById(current);const h=$('h1,h2',p);h&&h.focus()}
+  });
+  addEventListener('popstate',()=>go((location.hash||'#'+ids[0]).slice(1),{push:false}));
+  pgPrev.addEventListener('click',()=>step(-1)); pgNext.addEventListener('click',()=>step(1));
+  function step(n){const i=ids.indexOf(current)+n; if(i>=0&&i<ids.length) go(ids[i],{focus:true})}
+
+  // teclado: ← → / PageUp PageDown trocam de seção no modo app
+  d.addEventListener('keydown',e=>{
+    if(!appMode||modal.classList.contains('open')||e.altKey||e.ctrlKey||e.metaKey) return;
+    const t=e.target; if(t.closest('input,textarea,select,[role=tab],[contenteditable],iframe')) return;
+    if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();step(1)}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();step(-1)}
+  });
+  // gesto de swipe horizontal no mobile (modo app)
+  let sx=0,sy=0,st=0,sOk=false;
+  d.addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();sOk=appMode&&!!e.target.closest&&!e.target.closest('.tabs,.proj-list,.browser,.modal,.nav')},{passive:true});
+  d.addEventListener('touchend',e=>{if(!sOk)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Date.now()-st<600&&Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*1.6)step(dx<0?1:-1)},{passive:true});
+
+  /* ---------- menu mobile ---------- */
+  function closeMenu(){menu.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')}
+  menuBtn.addEventListener('click',()=>{const o=menu.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(o));if(o)$('a',menu).focus()});
+  d.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){closeMenu();menuBtn.focus()}});
+  d.addEventListener('click',e=>{if(menu.classList.contains('open')&&!e.target.closest('.nav'))closeMenu()});
+
+  /* ---------- modo app x página ---------- */
+  const modeBtn=$('#mode-btn'), modeLabel=$('#mode-label');
+  function setMode(app,{keep=true}={}){
+    appMode=app; body.classList.toggle('app',app); root.classList.toggle('app-lock',app); if(app) scrollTo(0,0);
+    modeBtn.setAttribute('aria-pressed',String(app)); modeLabel.textContent=app?'Modo app':'Página';
+    modeBtn.title=app?'Modo app: uma seção por tela. Clique para ver como página contínua.':'Página contínua. Clique para voltar ao modo app (uma tela).';
+    try{localStorage.setItem('fm-mode',app?'app':'scroll')}catch(e){}
+    panels.forEach(p=>p.classList.remove('active','tall'));
+    if(keep) go(current,{push:false,smooth:false});
+    if(!app) updateScrollProgress();
+  }
+  modeBtn.addEventListener('click',()=>setMode(!appMode));
+
+  // scroll-spy (modo página)
+  const spy=new IntersectionObserver(es=>{if(appMode)return;es.forEach(e=>{if(e.isIntersecting){markNav(e.target.id);history.replaceState(null,'','#'+e.target.id)}})},{rootMargin:'-45% 0px -50% 0px'});
+  panels.forEach(p=>spy.observe(p));
+  function updateScrollProgress(){if(appMode)return;const h=root.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%'}
+  addEventListener('scroll',()=>{d.querySelector('.nav').classList.toggle('scrolled',scrollY>8||appMode);updateScrollProgress()},{passive:true});
+
+  /* ---------- abas acessíveis genéricas ---------- */
+  function tablist(list,onSelect){
+    const ts=$$('[role=tab]',list);
+    ts.forEach((t,i)=>{
+      t.addEventListener('click',()=>onSelect(t,false));
+      t.addEventListener('keydown',e=>{
+        const k=e.key; let n=null;
+        if(k==='ArrowDown'||k==='ArrowRight') n=ts[(i+1)%ts.length];
+        else if(k==='ArrowUp'||k==='ArrowLeft') n=ts[(i-1+ts.length)%ts.length];
+        else if(k==='Home') n=ts[0]; else if(k==='End') n=ts[ts.length-1];
+        if(n){e.preventDefault();e.stopPropagation();onSelect(n,true)}
+      });
+    });
+    return ts;
+  }
+  function selectTab(ts,t,focus){
+    ts.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1});
+    if(focus) t.focus({preventScroll:true});
+    // mantém a aba visível dentro da própria lista (sem rolar a página)
+    const l=t.parentElement; if(l.scrollWidth>l.clientWidth){const x=t.offsetLeft-l.offsetLeft;if(x<l.scrollLeft||x+t.offsetWidth>l.scrollLeft+l.clientWidth)l.scrollTo({left:x-12,behavior:reduce?'auto':'smooth'})}
+  }
+
+  // Projetos (master-detail)
+  const projTabs=tablist($('.proj-list'),(t,f)=>{selectTab(projTabs,t,f);$$('.proj-stage .proj').forEach(a=>a.classList.toggle('on',a.id===t.getAttribute('aria-controls')));const p=d.getElementById('projetos');if(appMode)fitPanel(p)});
+  $('#proj-nexus').classList.add('on');
+
+  /* ---------- Demos (HTML dentro de HTML) ---------- */
+  const frame=$('#demo-frame'), url=$('#demo-url'), open=$('#demo-open'), gate=$('#frame-gate'), loading=$('#frame-loading'), dpanel=$('#demo-panel');
+  let liveLoaded=false, demoReady=false, activeDemo=null;
+  const tpl=src=>{const el=d.getElementById('tpl-'+src.split('/').pop().replace('.html',''));return el?el.innerHTML:null};
+  function loadInto(f,src){const html=tpl(src);if(html!==null){f.removeAttribute('src');f.srcdoc=html}else{f.removeAttribute('srcdoc');f.src=src}}
+  frame.addEventListener('load',()=>loading.classList.remove('on'));
+  const tabs=tablist($('#demos .tabs'),(t,f)=>selectDemo(t,f));
+  function selectDemo(t,focus){
+    if(!t) return; selectTab(tabs,t,focus); activeDemo=t; demoReady=true;
+    dpanel.setAttribute('aria-labelledby',t.id); url.textContent=t.dataset.url;
+    const name=t.querySelector('span').firstChild.textContent.trim(); frame.title='Demo interativa: '+name;
+    if(t.dataset.live){
+      open.href=t.dataset.live; open.hidden=false;
+      if(liveLoaded){gate.hidden=true}else{gate.hidden=false;frame.removeAttribute('srcdoc');frame.src='about:blank'}
+    }else{
+      gate.hidden=true; liveLoaded=false; loading.classList.add('on'); loadInto(frame,t.dataset.src);
+      const hasTpl=tpl(t.dataset.src)!==null; open.hidden=hasTpl; if(!hasTpl) open.href=t.dataset.src;
+    }
+  }
+  $('#gate-load').addEventListener('click',()=>{liveLoaded=true;gate.hidden=true;loading.classList.add('on');frame.removeAttribute('srcdoc');frame.src=activeDemo.dataset.live;frame.focus()});
+  function ensureDemo(){if(!demoReady) selectDemo(tabs.find(t=>t.getAttribute('aria-selected')==='true')||tabs[0],false)}
+  new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){ensureDemo();o.disconnect()}},{rootMargin:'200px'}).observe(d.getElementById('demos'));
+
+  /* ---------- modal de preview ---------- */
+  const modal=$('#modal'), mf=$('#modal-frame'), mt=$('#modal-title'), mclose=$('#modal-close'); let lastFocus=null;
+  $$('[data-preview]').forEach(b=>b.addEventListener('click',()=>{lastFocus=b;loadInto(mf,b.dataset.preview);mt.textContent=b.dataset.title;modal.classList.add('open');body.style.overflow='hidden';mclose.focus()}));
+  function closeModal(){if(!modal.classList.contains('open'))return;modal.classList.remove('open');mf.removeAttribute('srcdoc');mf.src='about:blank';body.style.overflow='';lastFocus&&lastFocus.focus({preventScroll:true})}
+  modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+  mclose.addEventListener('click',closeModal);
+  d.addEventListener('keydown',e=>{if(!modal.classList.contains('open'))return;if(e.key==='Escape')closeModal();if(e.key==='Tab'){e.preventDefault();(d.activeElement===mclose?mf:mclose).focus()}});
+
+  /* ---------- reveal (modo página) ---------- */
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  $$('.reveal').forEach(el=>io.observe(el));
+  $('#year').textContent=new Date().getFullYear();
+
+  /* ---------- início ---------- */
+  current=(location.hash||'').slice(1); if(!ids.includes(current)) current=ids[0];
+  d.querySelector('.nav').classList.add('scrolled');
+  setMode(appMode);
+  if(!appMode&&location.hash) requestAnimationFrame(()=>go(current,{push:false,smooth:false}));
+})();
+
+</script>
+</body>
+</html>

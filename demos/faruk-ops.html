@@ -1,0 +1,40 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Faruk Ops · demonstração</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fffbf5;color:#1c1917;font-size:14px}
+svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.banner{background:#ffedd5;color:#9a3412;font-size:12px;text-align:center;padding:5px}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:#fff;border-bottom:1px solid #f5e6d3;flex-wrap:wrap;gap:10px}
+.brand{display:flex;align-items:center;gap:10px}.mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,#ea580c,#f59e0b);display:grid;place-items:center;color:#fff}
+.brand b{font-size:16px}.brand small{display:block;color:#a8a29e;font-size:12px}
+.btn{border:0;background:#ea580c;color:#fff;border-radius:10px;padding:9px 14px;font:inherit;font-weight:600;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.stats{display:flex;gap:10px;padding:14px 22px;flex-wrap:wrap}
+.stat{background:#fff;border:1px solid #f5e6d3;border-radius:12px;padding:10px 14px;min-width:120px}.stat small{color:#a8a29e}.stat b{display:block;font-size:20px}
+.board{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:0 22px 22px}
+.col{background:#fff;border:1px solid #f5e6d3;border-radius:14px;padding:12px;min-height:300px}
+.col h3{margin:0 0 10px;font-size:13px;display:flex;justify-content:space-between;align-items:center;text-transform:uppercase;letter-spacing:.06em;color:#78716c}
+.col h3 span{background:#f5f5f4;border-radius:99px;padding:1px 8px;font-size:12px}
+.order{border:1px solid #f5e6d3;border-left:4px solid var(--c);border-radius:10px;padding:10px;margin-bottom:8px;background:#fffdf9;animation:in .3s}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+.order b{display:flex;justify-content:space-between}.order small{color:#a8a29e}.order ul{margin:6px 0;padding-left:18px;color:#57534e}
+.order button{width:100%;border:1px solid #fed7aa;background:#fff7ed;color:#c2410c;border-radius:8px;padding:6px;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}
+.order button:hover{background:#ffedd5}
+.tag{font-size:11px;font-weight:600;padding:2px 7px;border-radius:99px;background:#f5f5f4;color:#57534e}
+@media(max-width:760px){.board{grid-template-columns:1fr 1fr}}
+</style></head><body>
+<div class="banner">Demonstração · pedidos simulados · não é sistema em produção</div>
+<header><div class="brand"><div class="mark"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 10h7M8.5 13.5h7M8.5 17h4"/></svg></div><div><b>Faruk Operations OS</b><small>Painel do salão e da cozinha</small></div></div>
+<button class="btn" id="new"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Simular novo pedido</button></header>
+<div class="stats"><div class="stat"><small>Em aberto</small><b id="s-open">0</b></div><div class="stat"><small>Entregues</small><b id="s-done">0</b></div><div class="stat"><small>Canal</small><b style="font-size:14px;margin-top:6px">Balcão · Mesa · Delivery</b></div></div>
+<div class="board" id="board"></div>
+<script>
+const COLS=[["novo","Novos","#3b82f6","Iniciar preparo"],["preparo","Em preparo","#f59e0b","Marcar pronto"],["pronto","Prontos","#10b981","Entregar"],["entregue","Entregues","#a8a29e",null]];
+const ITENS=["Prato do dia","Salada","Suco natural","Refrigerante","Sobremesa","Porção","Lanche"],CAN=["Mesa 4","Balcão","Delivery","Mesa 7","Mesa 2"];
+let n=100,O=[];
+function rnd(a){return a[Math.floor(Math.random()*a.length)]}
+function add(){const k=1+Math.floor(Math.random()*3),it=[];for(let i=0;i<k;i++)it.push((1+Math.floor(Math.random()*2))+"× "+rnd(ITENS));O.unshift({id:++n,c:rnd(CAN),it,s:0,t:new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})});draw()}
+function draw(){document.getElementById('board').innerHTML=COLS.map((c,ci)=>{const L=O.filter(o=>o.s===ci);return `<div class="col"><h3>${c[1]}<span>${L.length}</span></h3>${L.map(o=>`<div class="order" style="--c:${c[2]}"><b>#${o.id} <span class="tag">${o.c}</span></b><small>${o.t}</small><ul>${o.it.map(i=>`<li>${i}</li>`).join('')}</ul>${c[3]?`<button data-id="${o.id}">${c[3]} →</button>`:''}</div>`).join('')}</div>`}).join('');
+document.querySelectorAll('.order button').forEach(b=>b.onclick=()=>{const o=O.find(x=>x.id==b.dataset.id);o.s++;draw()});
+document.getElementById('s-open').textContent=O.filter(o=>o.s<3).length;document.getElementById('s-done').textContent=O.filter(o=>o.s===3).length;}
+document.getElementById('new').onclick=add;add();add();add();O[1].s=1;O[2].s=2;draw();
+</script></body></html>
