@@ -298,3 +298,8 @@ html,body{overflow-x:clip}
   body.app .sec-head h2,body.app .proj-side h2,body.app .demo-side h2{font-size:26px}
   body.app .hero h1{font-size:34px}
 }
+
+/* figura de projeto (Post-it Lara HUD) */
+.shot{margin:0 0 16px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.shot img{max-width:100%;height:auto;max-height:240px;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line);background:#0b1220}
+.shot figcaption{font-size:12.5px;color:var(--muted)}
